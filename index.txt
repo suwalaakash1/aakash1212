@@ -1,0 +1,13 @@
+git init 
+
+
+
+git add filename
+
+
+
+git commit -m:workshop"
+
+git push 
+
+https://github.com/suwalaakash1/aakash1212.git
