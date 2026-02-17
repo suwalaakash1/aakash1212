@@ -1,2 +1,2 @@
 # github workshop
-- testing the repo
+- testing the repository
